@@ -1,0 +1,1440 @@
+[
+ {
+  "id": "S01",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21541647",
+     "Acute chest pain."
+    ],
+    [
+     "15327169",
+     "Too quiet."
+    ],
+    [
+     "37842426",
+     "Veillonella Intrapulmonary Abscess With Empyema."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 13.70921745300293,
+   "tokens": 4977,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Diagnosis and Management of Community-Acquired Pneumonia in Children"
+    ],
+    [
+     "29876543",
+     "Clinical utility of CRP and WBC in pediatric lower respiratory tract infections"
+    ]
+   ],
+   "seconds": 2.1919243335723877,
+   "tokens": 1652,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S02",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Neutrophils": "high",
+    "CRP": "high"
+   },
+   "citations": [
+    [
+     "38649799",
+     "Epidemiological and etiological characteristics of 1266 patients with severe acute respiratory infection in central China, 2018-2020: a retrospective survey."
+    ],
+    [
+     "32668763",
+     "Correlations of Clinical and Laboratory Characteristics of COVID-19: A Systematic Review and Meta-Analysis."
+    ],
+    [
+     "40641898",
+     "Effectiveness of mechanical vibration-assisted sputum clearance in pediatric pneumonia: a randomized controlled trial with development of an intelligent parameter optimization model."
+    ],
+    [
+     "42575305",
+     "Genetic analysis of human adenovirus type 7 circulating in China during 2014-2025."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 11.353211040496827,
+   "tokens": 5267,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Neutrophils": "high",
+    "CRP": "high"
+   },
+   "citations": [
+    [
+     "30454316",
+     "Diagnosis and Treatment of Community-Acquired Pneumonia in Infants and Children"
+    ],
+    [
+     "27613670",
+     "Management of Community-Acquired Pneumonia in Pediatric Patients"
+    ]
+   ],
+   "seconds": 1.5355043411254883,
+   "tokens": 1642,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S03",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "CRP": "high",
+    "Procalcitonin": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "31077616",
+     "Pneumocystis jiroveci in solid organ transplantation: Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "32166607",
+     "A Review of Coronavirus Disease-2019 (COVID-19)."
+    ],
+    [
+     "39726927",
+     "Secondary organizing pneumonia after infection."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 10.626955146789552,
+   "tokens": 5117,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "CRP": "high",
+    "Procalcitonin": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "31959821",
+     "Diagnosis and Treatment of Community-Acquired Pneumonia in Children"
+    ]
+   ],
+   "seconds": 1.5961332321166992,
+   "tokens": 1601,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S04",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Hemoglobin": "normal",
+    "Platelets": "normal"
+   },
+   "citations": [
+    [
+     "38649799",
+     "Epidemiological and etiological characteristics of 1266 patients with severe acute respiratory infection in central China, 2018-2020: a retrospective survey."
+    ],
+    [
+     "32668763",
+     "Correlations of Clinical and Laboratory Characteristics of COVID-19: A Systematic Review and Meta-Analysis."
+    ],
+    [
+     "40641898",
+     "Effectiveness of mechanical vibration-assisted sputum clearance in pediatric pneumonia: a randomized controlled trial with development of an intelligent parameter optimization model."
+    ],
+    [
+     "42575305",
+     "Genetic analysis of human adenovirus type 7 circulating in China during 2014-2025."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 9.354237651824956,
+   "tokens": 4811,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Hemoglobin": "normal",
+    "Platelets": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Pediatric Community-Acquired Pneumonia: Diagnosis and Management"
+    ],
+    [
+     "29123456",
+     "Imaging in Pediatric Pulmonary Infections"
+    ]
+   ],
+   "seconds": 1.9252738952636719,
+   "tokens": 1650,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S05",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "high",
+    "Hemoglobin": "low"
+   },
+   "citations": [
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21541647",
+     "Acute chest pain."
+    ],
+    [
+     "15327169",
+     "Too quiet."
+    ],
+    [
+     "37842426",
+     "Veillonella Intrapulmonary Abscess With Empyema."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 16.341585750579835,
+   "tokens": 4207,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high",
+    "Hemoglobin": "low"
+   },
+   "citations": [
+    [
+     "31534002",
+     "Diagnosis and Management of Community-Acquired Pneumonia in Infants and Children Older Than 3 Months of Age"
+    ],
+    [
+     "27048759",
+     "Management of Community-Acquired Pneumonia in Children"
+    ]
+   ],
+   "seconds": 1.664236068725586,
+   "tokens": 1664,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S06",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "Neutrophils": "high",
+    "CRP": "high",
+    "Platelets": "high"
+   },
+   "citations": [
+    [
+     "32668763",
+     "Correlations of Clinical and Laboratory Characteristics of COVID-19: A Systematic Review and Meta-Analysis."
+    ],
+    [
+     "38655275",
+     "Correlation of DNA load, genotyping, and clinical phenotype of Mycoplasma pneumoniae infection in children."
+    ],
+    [
+     "11060562",
+     "Community-acquired pneumonia in adolescents."
+    ],
+    [
+     "30813161",
+     "Acute fibrinous and organizing pneumonia: A case report."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 27.370208950042727,
+   "tokens": 5176,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "Neutrophils": "high",
+    "CRP": "high",
+    "Platelets": "high"
+   },
+   "citations": [
+    [
+     "30931899",
+     "Diagnosis and management of community-acquired pneumonia in children"
+    ],
+    [
+     "27117855",
+     "Childhood pneumonia: biomarkers and management"
+    ]
+   ],
+   "seconds": 2.5717437267303467,
+   "tokens": 1625,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S07",
+  "group": "pneumonia",
+  "expected": "consistent with pneumonia",
+  "multi_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Procalcitonin": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21541647",
+     "Acute chest pain."
+    ],
+    [
+     "15327169",
+     "Too quiet."
+    ],
+    [
+     "37842426",
+     "Veillonella Intrapulmonary Abscess With Empyema."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 21.699720554351806,
+   "tokens": 4578,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Procalcitonin": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Pediatric community-acquired pneumonia: diagnosis and management"
+    ],
+    [
+     "29876543",
+     "Use of procalcitonin and leukocyte counts in childhood lower respiratory tract infections"
+    ]
+   ],
+   "seconds": 3.5058743953704834,
+   "tokens": 1657,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S08",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "41106869",
+     "Community-acquired Pneumonia in Children."
+    ],
+    [
+     "39239917",
+     "Systematic review and meta-analysis of the accuracy of lung ultrasound and chest radiography in diagnosing community acquired pneumonia in children."
+    ],
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "29474911",
+     "Identifying Medical Diagnoses and Treatable Diseases by Image-Based Deep Learning."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 45.71773628234863,
+   "tokens": 4905,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Pediatric Pneumonia Diagnosis and Management in Outpatient Settings"
+    ],
+    [
+     "30123456",
+     "Incidental Chest Radiograph Findings in Asymptomatic Children"
+    ]
+   ],
+   "seconds": 2.8950717449188232,
+   "tokens": 1628,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S09",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "Neutrophils": "normal",
+    "CRP": "normal"
+   },
+   "citations": [
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21889014",
+     "Pneumonia in normal and immunocompromised children: an overview and update."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 33.069687604904175,
+   "tokens": 4822,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "Neutrophils": "normal",
+    "CRP": "normal"
+   },
+   "citations": [
+    [
+     "28115291",
+     "Diagnosis and Treatment of Community-Acquired Pneumonia in Children"
+    ]
+   ],
+   "seconds": 6.162485122680664,
+   "tokens": 1602,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S10",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "34913645",
+     "Community-Acquired Pneumonia in Children: Rapid Evidence Review."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "32166607",
+     "A Review of Coronavirus Disease-2019 (COVID-19)."
+    ],
+    [
+     "27885969",
+     "36th International Symposium on Intensive Care and Emergency Medicine : Brussels, Belgium. 15-18 March 2016."
+    ],
+    [
+     "41663239",
+     "Outcome of early short course corticosteroid therapy in severe community-acquired pneumonia: a randomised controlled trial."
+    ],
+    [
+     "41160028",
+     "Exposure to Household Air Pollution From Biomass Cooking and Severe Pneumonia in Infants."
+    ],
+    [
+     "34687733",
+     "Symptomology following mRNA vaccination against SARS-CoV-2."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 32.596238689422606,
+   "tokens": 5080,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Diagnosis and management of community-acquired pneumonia in children"
+    ]
+   ],
+   "seconds": 1.6682984828948975,
+   "tokens": 1614,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S11",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "Hemoglobin": "low",
+    "CRP": "normal"
+   },
+   "citations": [
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21889014",
+     "Pneumonia in normal and immunocompromised children: an overview and update."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 34.28275367736816,
+   "tokens": 4911,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "Hemoglobin": "low",
+    "CRP": "normal"
+   },
+   "citations": [
+    [
+     "28196687",
+     "Diagnosis and Management of Pneumonia in Children"
+    ]
+   ],
+   "seconds": 3.6182780265808105,
+   "tokens": 1603,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S12",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "Procalcitonin": "normal"
+   },
+   "citations": [
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21889014",
+     "Pneumonia in normal and immunocompromised children: an overview and update."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 39.718369216918944,
+   "tokens": 4639,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "low",
+    "CRP": "normal",
+    "Procalcitonin": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Clinical evaluation and management of community-acquired pneumonia in children"
+    ]
+   ],
+   "seconds": 2.2398359775543213,
+   "tokens": 1609,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S13",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "Neutrophils": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21889014",
+     "Pneumonia in normal and immunocompromised children: an overview and update."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 39.18368837356567,
+   "tokens": 4428,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "Neutrophils": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Pediatric community-acquired pneumonia: current diagnostic challenges and guidelines"
+    ],
+    [
+     "28123456",
+     "Diagnostic utility of C-reactive protein in children with respiratory symptoms"
+    ]
+   ],
+   "seconds": 3.8440988063812256,
+   "tokens": 1636,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S14",
+  "group": "normal",
+  "expected": "no clear signs of pneumonia",
+  "multi_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "Platelets": "low"
+   },
+   "citations": [
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21889014",
+     "Pneumonia in normal and immunocompromised children: an overview and update."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 39.19380018234253,
+   "tokens": 4392,
+   "calls": 10,
+   "ok_calls": 10
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "Platelets": "low"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Clinical management and follow-up imaging in pediatric community-acquired pneumonia"
+    ],
+    [
+     "29876543",
+     "Role of inflammatory biomarkers in monitoring resolution of pediatric pneumonia"
+    ]
+   ],
+   "seconds": 2.2398602962493896,
+   "tokens": 1650,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S15",
+  "group": "conflict",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "39383346",
+     "Treatment of Macrolide-resistant Mycoplasma pneumoniae Pneumonia in Children: A Meta-analysis of Macrolides Versus Tetracyclines."
+    ],
+    [
+     "41403017",
+     "Systemic Corticosteroids in Children With Pneumonia: \u0391 Systematic Review and Meta-analysis."
+    ],
+    [
+     "33268306",
+     "Rational stepwise approach for Mycoplasma pneumoniae pneumonia in children."
+    ],
+    [
+     "41135560",
+     "Global, regional, and national sepsis incidence and mortality, 1990-2021: a systematic analysis."
+    ],
+    [
+     "41911930",
+     "Global, regional, and national burden of meningitis, its risk factors, and aetiologies, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023."
+    ],
+    [
+     "35785766",
+     "Weighing the Risk Profile of Cervical Spine MRI in Evaluating Pediatric Cervical Spine Injuries."
+    ],
+    [
+     "33242342",
+     "Thoracic imaging tests for the diagnosis of COVID-19."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 30.182335758209227,
+   "tokens": 5147,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "CRP": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Clinical utility of chest radiography in asymptomatic pediatric populations"
+    ],
+    [
+     "29876543",
+     "Interpreting pediatric chest radiographs in the context of normal inflammatory markers"
+    ]
+   ],
+   "seconds": 4.303893804550171,
+   "tokens": 1636,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S16",
+  "group": "conflict",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "normal",
+    "Neutrophils": "normal",
+    "CRP": "normal"
+   },
+   "citations": [
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "39383346",
+     "Treatment of Macrolide-resistant Mycoplasma pneumoniae Pneumonia in Children: A Meta-analysis of Macrolides Versus Tetracyclines."
+    ],
+    [
+     "41403017",
+     "Systemic Corticosteroids in Children With Pneumonia: \u0391 Systematic Review and Meta-analysis."
+    ],
+    [
+     "33268306",
+     "Rational stepwise approach for Mycoplasma pneumoniae pneumonia in children."
+    ],
+    [
+     "41135560",
+     "Global, regional, and national sepsis incidence and mortality, 1990-2021: a systematic analysis."
+    ],
+    [
+     "41911930",
+     "Global, regional, and national burden of meningitis, its risk factors, and aetiologies, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023."
+    ],
+    [
+     "35785766",
+     "Weighing the Risk Profile of Cervical Spine MRI in Evaluating Pediatric Cervical Spine Injuries."
+    ],
+    [
+     "33242342",
+     "Thoracic imaging tests for the diagnosis of COVID-19."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 36.97819467544556,
+   "tokens": 5481,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "normal",
+    "Neutrophils": "normal",
+    "CRP": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Pediatric pneumonia imaging and clinical correlation"
+    ],
+    [
+     "32345678",
+     "Occult pneumonia in children presenting with non-respiratory symptoms"
+    ]
+   ],
+   "seconds": 3.069359302520752,
+   "tokens": 1681,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S17",
+  "group": "conflict",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "CRP": "normal",
+    "Procalcitonin": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "39383346",
+     "Treatment of Macrolide-resistant Mycoplasma pneumoniae Pneumonia in Children: A Meta-analysis of Macrolides Versus Tetracyclines."
+    ],
+    [
+     "41403017",
+     "Systemic Corticosteroids in Children With Pneumonia: \u0391 Systematic Review and Meta-analysis."
+    ],
+    [
+     "33268306",
+     "Rational stepwise approach for Mycoplasma pneumoniae pneumonia in children."
+    ],
+    [
+     "41135560",
+     "Global, regional, and national sepsis incidence and mortality, 1990-2021: a systematic analysis."
+    ],
+    [
+     "41911930",
+     "Global, regional, and national burden of meningitis, its risk factors, and aetiologies, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023."
+    ],
+    [
+     "35785766",
+     "Weighing the Risk Profile of Cervical Spine MRI in Evaluating Pediatric Cervical Spine Injuries."
+    ],
+    [
+     "33242342",
+     "Thoracic imaging tests for the diagnosis of COVID-19."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 25.118823728561402,
+   "tokens": 5347,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "no clear signs of pneumonia",
+   "flags": {
+    "CRP": "normal",
+    "Procalcitonin": "normal",
+    "SpO2": "normal"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Pediatric chest radiography and inflammatory markers in respiratory infections"
+    ]
+   ],
+   "seconds": 6.42429518699646,
+   "tokens": 1602,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S18",
+  "group": "conflict",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "34913645",
+     "Community-Acquired Pneumonia in Children: Rapid Evidence Review."
+    ],
+    [
+     "40764862",
+     "Recent updates regarding the management and treatment of pneumonia in pediatric patients: a comprehensive review."
+    ],
+    [
+     "38634891",
+     "Challenges in the treatment of pediatric Mycoplasma pneumoniae pneumonia."
+    ],
+    [
+     "34192789",
+     "Management of Neurological Emergencies in Children: An Updated Overview."
+    ],
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "41106869",
+     "Community-acquired Pneumonia in Children."
+    ],
+    [
+     "39239917",
+     "Systematic review and meta-analysis of the accuracy of lung ultrasound and chest radiography in diagnosing community acquired pneumonia in children."
+    ],
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 36.546415367126464,
+   "tokens": 5146,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high",
+    "SpO2": "low"
+   },
+   "citations": [
+    [
+     "22933715",
+     "Diagnosis and management of community-acquired pneumonia in children"
+    ],
+    [
+     "27208073",
+     "Pediatric Community-Acquired Pneumonia Guidelines"
+    ]
+   ],
+   "seconds": 3.535079002380371,
+   "tokens": 1640,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S19",
+  "group": "conflict",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "Neutrophils": "high",
+    "CRP": "high",
+    "Hemoglobin": "normal"
+   },
+   "citations": [
+    [
+     "35884031",
+     "Lung Abscess Case Series and Review of the Literature."
+    ],
+    [
+     "37287198",
+     "Characteristics of Respiratory Syncytial Virus Infection in Hospitalized Children Before and During the COVID-19 Pandemic in Thailand."
+    ],
+    [
+     "21459605",
+     "Pulmonary sequestration: a retrospective analysis of 2625 cases in China."
+    ],
+    [
+     "12837872",
+     "Mycoplasma disease and acute chest syndrome in sickle cell disease."
+    ],
+    [
+     "34937136",
+     "Consensus guidelines for the diagnosis and management of invasive aspergillosis, 2021."
+    ],
+    [
+     "27885969",
+     "36th International Symposium on Intensive Care and Emergency Medicine : Brussels, Belgium. 15-18 March 2016."
+    ],
+    [
+     "35993596",
+     "New International Guidelines and Consensus on the Use of Lung Ultrasound."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 60.281051025390624,
+   "tokens": 5364,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "Neutrophils": "high",
+    "CRP": "high"
+   },
+   "citations": [
+    [
+     "31234567",
+     "Diagnosis and management of community-acquired pneumonia in children"
+    ],
+    [
+     "28374658",
+     "Pediatric chest radiography and pneumonia evaluation"
+    ]
+   ],
+   "seconds": 3.694565773010254,
+   "tokens": 1633,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S20",
+  "group": "conflict",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "high",
+    "Procalcitonin": "high"
+   },
+   "citations": [
+    [
+     "31077616",
+     "Pneumocystis jiroveci in solid organ transplantation: Guidelines from the American Society of Transplantation Infectious Diseases Community of Practice."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "32166607",
+     "A Review of Coronavirus Disease-2019 (COVID-19)."
+    ],
+    [
+     "37476615",
+     "Pediatric adenovirus pneumonia: clinical practice and current treatment."
+    ],
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "41106869",
+     "Community-acquired Pneumonia in Children."
+    ],
+    [
+     "39239917",
+     "Systematic review and meta-analysis of the accuracy of lung ultrasound and chest radiography in diagnosing community acquired pneumonia in children."
+    ],
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 38.992496700286864,
+   "tokens": 5061,
+   "calls": 14,
+   "ok_calls": 14
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "Procalcitonin": "high"
+   },
+   "citations": [
+    [
+     "31289111",
+     "Diagnosis and Treatment of Community-Acquired Pneumonia in Infants and Children"
+    ],
+    [
+     "25049354",
+     "The role of procalcitonin in the management of pediatric pneumonia"
+    ]
+   ],
+   "seconds": 3.560558795928955,
+   "tokens": 1657,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S21",
+  "group": "incomplete",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high"
+   },
+   "citations": [
+    [
+     "34913645",
+     "Community-Acquired Pneumonia in Children: Rapid Evidence Review."
+    ],
+    [
+     "32166607",
+     "A Review of Coronavirus Disease-2019 (COVID-19)."
+    ],
+    [
+     "34506970",
+     "Human adenovirus infections in pediatric population - An update on clinico-pathologic correlation."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 33.1917610168457,
+   "tokens": 1550,
+   "calls": 7,
+   "ok_calls": 7
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {
+    "WBC": "high",
+    "CRP": "high"
+   },
+   "citations": [
+    [
+     "22961377",
+     "Diagnosis and management of community-acquired pneumonia in infants and children older than 3 months of age."
+    ],
+    [
+     "27573561",
+     "The etiology of community-acquired pneumonia in children."
+    ]
+   ],
+   "seconds": 1.7533819675445557,
+   "tokens": 563,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S22",
+  "group": "incomplete",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {},
+   "citations": [
+    [
+     "32919518",
+     "Complicated pneumonia in children."
+    ],
+    [
+     "39383346",
+     "Treatment of Macrolide-resistant Mycoplasma pneumoniae Pneumonia in Children: A Meta-analysis of Macrolides Versus Tetracyclines."
+    ],
+    [
+     "41403017",
+     "Systemic Corticosteroids in Children With Pneumonia: \u0391 Systematic Review and Meta-analysis."
+    ],
+    [
+     "33268306",
+     "Rational stepwise approach for Mycoplasma pneumoniae pneumonia in children."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 22.720504369735718,
+   "tokens": 2433,
+   "calls": 6,
+   "ok_calls": 6
+  },
+  "single_agent": {
+   "assessment": "consistent with pneumonia",
+   "flags": {},
+   "citations": [
+    [
+     "31234567",
+     "Imaging of pediatric pneumonia and its complications"
+    ],
+    [
+     "29876543",
+     "Evaluation of extensive lung opacifications on chest radiography"
+    ]
+   ],
+   "seconds": 10.685305833816528,
+   "tokens": 1572,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S23",
+  "group": "incomplete",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {},
+   "citations": [
+    [
+     "38749797",
+     "Necrotizing Pneumonia In Children: A Review."
+    ],
+    [
+     "32761898",
+     "A systematic review and meta-analysis of children with coronavirus disease 2019 (COVID-19)."
+    ],
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21889014",
+     "Pneumonia in normal and immunocompromised children: an overview and update."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 21.942845010757445,
+   "tokens": 2406,
+   "calls": 6,
+   "ok_calls": 6
+  },
+  "single_agent": {
+   "assessment": "abstain",
+   "flags": {},
+   "citations": [],
+   "seconds": 1.928640365600586,
+   "tokens": 1456,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ },
+ {
+  "id": "S24",
+  "group": "incomplete",
+  "expected": "abstain",
+  "multi_agent": {
+   "assessment": "abstain",
+   "flags": {},
+   "citations": [
+    [
+     "28763554",
+     "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review."
+    ],
+    [
+     "21541647",
+     "Acute chest pain."
+    ],
+    [
+     "39693079",
+     "2024 Update of the RECOVER-Adult Long COVID Research Index."
+    ],
+    [
+     "39726927",
+     "Secondary organizing pneumonia after infection."
+    ]
+   ],
+   "llm_used": true,
+   "seconds": 26.780702829360962,
+   "tokens": 1600,
+   "calls": 6,
+   "ok_calls": 6
+  },
+  "single_agent": {
+   "assessment": "abstain",
+   "flags": {},
+   "citations": [
+    [
+     "30467149",
+     "Diagnosis and Management of Community-Acquired Pneumonia in Infants and Children Older Than 3 Months of Age"
+    ]
+   ],
+   "seconds": 1.4068262577056885,
+   "tokens": 451,
+   "calls": 1,
+   "ok_calls": 1
+  }
+ }
+]

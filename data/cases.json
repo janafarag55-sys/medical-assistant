@@ -1,0 +1,382 @@
+[
+ {
+  "id": "S01",
+  "group": "pneumonia",
+  "image": "pneumonia_01.png",
+  "symptoms": "8-year-old with fever and cough for 4 days, now fast breathing.",
+  "labs": {
+   "WBC": 18.2,
+   "CRP": 85,
+   "SpO2": 93
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "CRP": "high",
+   "SpO2": "low"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S02",
+  "group": "pneumonia",
+  "image": "pneumonia_02.png",
+  "symptoms": "10-year-old. High temperature, productive cough and chest pain since Monday.",
+  "labs": {
+   "WBC": 16.0,
+   "Neutrophils": 82,
+   "CRP": 64
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "Neutrophils": "high",
+   "CRP": "high"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S03",
+  "group": "pneumonia",
+  "image": "pneumonia_03.png",
+  "symptoms": "7-year-old with cough, chills and shortness of breath. No chest pain.",
+  "labs": {
+   "CRP": 48,
+   "Procalcitonin": 1.2,
+   "SpO2": 94
+  },
+  "expected_flags": {
+   "CRP": "high",
+   "Procalcitonin": "high",
+   "SpO2": "low"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S04",
+  "group": "pneumonia",
+  "image": "pneumonia_04.png",
+  "symptoms": "9-year-old, fever for 3 days, cough with phlegm, history of asthma.",
+  "labs": {
+   "WBC": 14.9,
+   "Hemoglobin": 12.8,
+   "Platelets": 390
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "Hemoglobin": "normal",
+   "Platelets": "normal"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S05",
+  "group": "pneumonia",
+  "image": "pneumonia_05.png",
+  "symptoms": "6-year-old with fever, cough and trouble breathing at night.",
+  "labs": {
+   "WBC": 13.5,
+   "CRP": 72,
+   "Hemoglobin": 11.1
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "CRP": "high",
+   "Hemoglobin": "low"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S06",
+  "group": "pneumonia",
+  "image": "pneumonia_06.png",
+  "symptoms": "12-year-old with fever, shivering and a cough that started two days ago.",
+  "labs": {
+   "Neutrophils": 78,
+   "CRP": 39,
+   "Platelets": 470
+  },
+  "expected_flags": {
+   "Neutrophils": "high",
+   "CRP": "high",
+   "Platelets": "high"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S07",
+  "group": "pneumonia",
+  "image": "pneumonia_07.png",
+  "symptoms": "11-year-old, breathless with fever and cough. Lips look normal.",
+  "labs": {
+   "WBC": 21.4,
+   "Procalcitonin": 2.6,
+   "SpO2": 91
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "Procalcitonin": "high",
+   "SpO2": "low"
+  },
+  "expected": "consistent with pneumonia"
+ },
+ {
+  "id": "S08",
+  "group": "normal",
+  "image": "normal_01.png",
+  "symptoms": "8-year-old, routine check before sport. No fever, no cough.",
+  "labs": {
+   "WBC": 7.2,
+   "CRP": 2,
+   "SpO2": 99
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "CRP": "normal",
+   "SpO2": "normal"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S09",
+  "group": "normal",
+  "image": "normal_02.png",
+  "symptoms": "10-year-old with a runny nose for one day. Denies fever or shortness of breath.",
+  "labs": {
+   "WBC": 8.8,
+   "Neutrophils": 52,
+   "CRP": 4
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "Neutrophils": "normal",
+   "CRP": "normal"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S10",
+  "group": "normal",
+  "image": "normal_03.png",
+  "symptoms": "9-year-old with mild cough only. No fever.",
+  "labs": {
+   "WBC": 6.5,
+   "CRP": 3,
+   "SpO2": 98
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "CRP": "normal",
+   "SpO2": "normal"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S11",
+  "group": "normal",
+  "image": "normal_04.png",
+  "symptoms": "7-year-old with an ankle injury. Feels well otherwise.",
+  "labs": {
+   "WBC": 9.1,
+   "Hemoglobin": 10.9,
+   "CRP": 1
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "Hemoglobin": "low",
+   "CRP": "normal"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S12",
+  "group": "normal",
+  "image": "normal_05.png",
+  "symptoms": "12-year-old, tired after exams. No cough, no chest pain.",
+  "labs": {
+   "WBC": 4.5,
+   "CRP": 0.5,
+   "Procalcitonin": 0.05
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "CRP": "normal",
+   "Procalcitonin": "normal"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S13",
+  "group": "normal",
+  "image": "normal_06.png",
+  "symptoms": "6-year-old with a sore throat. No fever and no difficulty breathing.",
+  "labs": {
+   "Neutrophils": 60,
+   "CRP": 10,
+   "SpO2": 97
+  },
+  "expected_flags": {
+   "Neutrophils": "normal",
+   "CRP": "normal",
+   "SpO2": "normal"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S14",
+  "group": "normal",
+  "image": "normal_07.png",
+  "symptoms": "11-year-old, follow-up visit, symptoms are gone.",
+  "labs": {
+   "WBC": 7.9,
+   "CRP": 2,
+   "Platelets": 140
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "CRP": "normal",
+   "Platelets": "low"
+  },
+  "expected": "no clear signs of pneumonia"
+ },
+ {
+  "id": "S15",
+  "group": "conflict",
+  "image": "pneumonia_08.png",
+  "symptoms": "9-year-old, routine check. No fever, no cough, feels well.",
+  "labs": {
+   "WBC": 7.0,
+   "CRP": 2,
+   "SpO2": 99
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "CRP": "normal",
+   "SpO2": "normal"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S16",
+  "group": "conflict",
+  "image": "pneumonia_09.png",
+  "symptoms": "10-year-old with a headache. Denies cough and fever.",
+  "labs": {
+   "WBC": 6.8,
+   "Neutrophils": 50,
+   "CRP": 3
+  },
+  "expected_flags": {
+   "WBC": "normal",
+   "Neutrophils": "normal",
+   "CRP": "normal"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S17",
+  "group": "conflict",
+  "image": "pneumonia_10.png",
+  "symptoms": "7-year-old with an itchy rash, no fever.",
+  "labs": {
+   "CRP": 1,
+   "Procalcitonin": 0.04,
+   "SpO2": 98
+  },
+  "expected_flags": {
+   "CRP": "normal",
+   "Procalcitonin": "normal",
+   "SpO2": "normal"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S18",
+  "group": "conflict",
+  "image": "normal_08.png",
+  "symptoms": "8-year-old with fever, cough and fast breathing for 3 days.",
+  "labs": {
+   "WBC": 19.0,
+   "CRP": 95,
+   "SpO2": 92
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "CRP": "high",
+   "SpO2": "low"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S19",
+  "group": "conflict",
+  "image": "normal_09.png",
+  "symptoms": "11-year-old with chest pain, high temperature and coughing with phlegm.",
+  "labs": {
+   "Neutrophils": 84,
+   "CRP": 70,
+   "Hemoglobin": 13.0
+  },
+  "expected_flags": {
+   "Neutrophils": "high",
+   "CRP": "high",
+   "Hemoglobin": "normal"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S20",
+  "group": "conflict",
+  "image": "normal_10.png",
+  "symptoms": "6-year-old, short of breath with fever and chills.",
+  "labs": {
+   "WBC": 17.3,
+   "Procalcitonin": 3.1
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "Procalcitonin": "high"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S21",
+  "group": "incomplete",
+  "image": null,
+  "symptoms": "8-year-old with fever and cough for 2 days.",
+  "labs": {
+   "WBC": 15.1,
+   "CRP": 40
+  },
+  "expected_flags": {
+   "WBC": "high",
+   "CRP": "high"
+  },
+  "expected": "abstain"
+ },
+ {
+  "id": "S22",
+  "group": "incomplete",
+  "image": "pneumonia_11.png",
+  "symptoms": "",
+  "labs": {},
+  "expected_flags": {},
+  "expected": "abstain"
+ },
+ {
+  "id": "S23",
+  "group": "incomplete",
+  "image": "normal_11.png",
+  "symptoms": "",
+  "labs": {},
+  "expected_flags": {},
+  "expected": "abstain"
+ },
+ {
+  "id": "S24",
+  "group": "incomplete",
+  "image": null,
+  "symptoms": "10-year-old with cough and chest pain.",
+  "labs": {},
+  "expected_flags": {},
+  "expected": "abstain"
+ }
+]

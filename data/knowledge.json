@@ -1,0 +1,14 @@
+[
+ {"when": ["fever", "cough", "chills", "sputum", "chest pain", "breathing difficulty"],
+  "text": "Fever, chills, a cough with phlegm, shortness of breath and chest pain are common symptoms of pneumonia. They range from mild to severe.",
+  "source": "MedlinePlus", "url": "https://medlineplus.gov/pneumonia.html"},
+ {"when": ["fever", "cough", "chills", "sputum"],
+  "text": "Pneumonia can be hard to recognise because its symptoms can look like a cold or flu.",
+  "source": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/pneumonia/diagnosis"},
+ {"when": ["breathing difficulty"],
+  "text": "Pneumonia can lower the amount of oxygen in the blood. Pulse oximetry measures it with a small sensor on the finger or ear.",
+  "source": "NHLBI", "url": "https://www.nhlbi.nih.gov/health/pneumonia/diagnosis"},
+ {"when": ["asthma", "lung disease", "diabetes", "sickle cell", "heart failure", "recent cold", "recent flu"],
+  "text": "Lung disease, a recent cold or flu, and some long-term conditions raise the risk of pneumonia.",
+  "source": "MedlinePlus", "url": "https://medlineplus.gov/pneumonia.html"}
+]

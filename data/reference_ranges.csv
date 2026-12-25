@@ -1,0 +1,8 @@
+test,low,high,unit
+WBC,4.5,13.5,10^3/uL
+Neutrophils,30,65,%
+CRP,0,10,mg/L
+Procalcitonin,0,0.1,ng/mL
+Hemoglobin,11.5,15.5,g/dL
+Platelets,150,450,10^3/uL
+SpO2,95,100,%

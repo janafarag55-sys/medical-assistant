@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Run the app", "type": "debugpy", "request": "launch", "module": "streamlit",
+     "args": ["run", "app.py"], "cwd": "${workspaceFolder}"},
+    {"name": "Train the image model", "type": "debugpy", "request": "launch",
+     "program": "${workspaceFolder}/train_image_model.py", "cwd": "${workspaceFolder}"},
+    {"name": "Evaluate", "type": "debugpy", "request": "launch", "module": "eval.evaluate",
+     "cwd": "${workspaceFolder}"}
+  ]
+}
