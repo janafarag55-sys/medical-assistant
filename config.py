@@ -12,7 +12,6 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 GROQ_MODELS = [m.strip() for m in os.getenv(
     "GROQ_MODELS", "openai/gpt-oss-20b,openai/gpt-oss-120b").split(",") if m.strip()]
 GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
-OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "").strip()
 NCBI_API_KEY = os.getenv("NCBI_API_KEY", "").strip()
 
 CACHE_DIR = ROOT / ".cache"

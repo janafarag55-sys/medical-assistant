@@ -33,7 +33,7 @@ flowchart TD
 | Verification | `check_evidence` rules; Groq explains the uncertainty |
 | Report | Groq summary; `validate_citations` rejects unknown PMIDs |
 
-**Fallbacks:** retry, second Groq model, local Ollama, then rules. Replies are cached in `.cache/`.
+**Fallbacks:** retry, second Groq model, then simple local rules. Replies are cached in `.cache/`.
 
 ## Run it
 See [START_HERE.md](START_HERE.md).

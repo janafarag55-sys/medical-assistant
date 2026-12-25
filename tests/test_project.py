@@ -21,7 +21,6 @@ CASES = json.loads(config.CASES_JSON.read_text(encoding="utf-8"))
 def offline(monkeypatch, tmp_path):
     monkeypatch.setattr(config, "GROQ_API_KEY", "")
     monkeypatch.setattr(config, "GEMINI_API_KEY", "")
-    monkeypatch.setattr(config, "OLLAMA_MODEL", "")
     monkeypatch.setattr(config, "CACHE_DIR", tmp_path)
 
     def no_internet(*args, **kwargs):

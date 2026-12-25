@@ -76,5 +76,5 @@ Read the files in this order: `state.py`, `graph.py`, `agents/`, `tools/validati
 - **What is the feedback loop?** On a conflict, the image is read again and PubMed gets a targeted search.
   If the conflict stays, the system abstains.
 - **Why do rules decide, not the LLM?** Rules give the same answer every time and can be tested.
-- **What if an API fails?** Retry, then the second Groq model, then Ollama, then simple rules.
+- **What if an API fails?** Retry, then the second Groq model, then simple rules.
 - **What does Grad-CAM show?** The areas that influenced the CNN, not the exact place of a disease.
