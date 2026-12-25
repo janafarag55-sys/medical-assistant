@@ -5,11 +5,17 @@ from tools.lab_tools import INFLAMMATION
 
 
 def lab_signal(rows):
-    """+1 inflammation markers raised, -1 markers checked and none raised, None = nothing usable."""
+    """+1 a marker is high, -1 all checked markers are normal, 0 unclear, None nothing usable.
+
+    A low marker is "unclear": for example, a low WBC does not speak against an infection.
+    This is a simple project rule, not a clinical conclusion.
+    """
     flags = [r["flag"] for r in rows if r["test"] in INFLAMMATION and r["flag"] in ("low", "normal", "high")]
     if not flags:
         return None
-    return 1 if "high" in flags else -1
+    if "high" in flags:
+        return 1
+    return 0 if "low" in flags else -1
 
 
 def check_evidence(image, clinical, labs):
@@ -49,6 +55,9 @@ def check_evidence(image, clinical, labs):
 
 
 def validate_citations(text, evidence):
-    """Return the PMIDs mentioned in the text that we never retrieved (they may be invented)."""
+    """Return the PMIDs mentioned in the text that we never retrieved (they may be invented).
+
+    This checks that a citation exists. It cannot check that the article supports the sentence.
+    """
     allowed = {a["pmid"] for a in evidence}
     return sorted(set(re.findall(r"PMID:?\s*(\d+)", text)) - allowed)

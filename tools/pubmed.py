@@ -1,4 +1,5 @@
 """TOOL 3: search_pubmed. Uses the free PubMed E-utilities (ESearch, then EFetch)."""
+import re
 import threading
 import time
 import xml.etree.ElementTree as ET
@@ -68,8 +69,17 @@ def search_pubmed(query, limit=4):
     return articles
 
 
+def same_title(first, second):
+    """Compare titles without capitals and punctuation. Only very small differences are allowed."""
+    a, b = (" ".join(re.findall(r"\w+", str(t).lower())) for t in (first, second))
+    return bool(a) and SequenceMatcher(None, a, b).ratio() >= 0.95
+
+
 def citation_is_real(pmid, title):
-    """Does this PMID exist, and does its title match? None = could not check (no connection)."""
+    """Does this PMID exist, and does its title match? None = could not check (no connection).
+
+    This is NOT a check that the article supports the report. A person must read it for that.
+    """
     pmid = str(pmid).strip()
     if not pmid.isdigit():
         return False
@@ -86,4 +96,4 @@ def citation_is_real(pmid, title):
             return None
         hit = {"title": articles[0]["title"] if articles else ""}
         cache_set(key, hit)
-    return SequenceMatcher(None, hit["title"].lower(), str(title).lower()).ratio() > 0.7
+    return same_title(hit["title"], title)

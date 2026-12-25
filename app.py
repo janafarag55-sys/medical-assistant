@@ -92,7 +92,8 @@ def show_result(result):
         for a in report["evidence"]:
             title = a["title"].replace("[", "(").replace("]", ")")
             st.markdown(f"**[{title}]({a['url']})**  \n{a['journal']}, {a['year']}. PMID {a['pmid']}")
-        st.caption("Found automatically. Read an article before relying on it."
+        st.caption("These articles are real, but the app does not check that they support the "
+                   "summary. Read an article before relying on it."
                    if report["evidence"] else "No articles could be found this time.")
     with tabs[3]:
         for number, step in enumerate(result["trace"], 1):

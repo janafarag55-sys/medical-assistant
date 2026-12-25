@@ -10,7 +10,7 @@ import tools.pubmed as pubmed
 from agents.clinical_agent import by_rules
 from graph import run_case
 from tools.lab_tools import check_labs, read_lab_pdf
-from tools.validation import validate_citations
+from tools.validation import lab_signal, validate_citations
 
 XRAY = Image.new("L", (64, 64), 90)
 SICK, WELL = "Fever, cough and fast breathing.", "Routine check. No fever, no cough."
@@ -88,6 +88,25 @@ def test_lab_flags_match_hand_written_answers():
 def test_negated_symptoms():
     assert by_rules("No fever, no cough.") == []
     assert by_rules("Fever but no cough") == ["fever"]
+    assert by_rules("No fever, cough for 3 days") == ["cough"]
+    assert by_rules("No chest pain, has fever and cough") == ["fever", "cough"]
+    assert by_rules("No fever and has cough") == ["cough"]
+    assert by_rules("Denies fever, cough or chest pain") == []
+    assert by_rules("Denies fever, cough, and chest pain.") == []
+
+
+def test_low_markers_are_unclear_not_reassuring():
+    assert lab_signal(check_labs({"WBC": 2})) == 0
+    assert lab_signal(check_labs({"WBC": 2, "CRP": 80})) == 1
+    assert lab_signal(check_labs({"WBC": 7, "CRP": 2})) == -1
+    assert lab_signal(check_labs({"Hemoglobin": 9})) is None
+
+
+def test_titles_must_match_closely():
+    title = "Pneumonia in children: a review of diagnosis"
+    assert pubmed.same_title(title, "Pneumonia in Children - A Review of Diagnosis.")
+    assert not pubmed.same_title(title, "Pneumonia in adults: a review of treatment")
+    assert not pubmed.same_title("", "")
 
 
 def test_pdf_report():

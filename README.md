@@ -82,7 +82,10 @@ Both systems ran on the same 24 synthetic cases. The single agent is one Gemini 
 - 24 synthetic cases are too few to prove medical performance. The conflict and incomplete cases were written
   to test abstention, which is a feature the multi-agent system was designed for.
 - Citation accuracy is high by design, because the articles come directly from PubMed.
-- A real PubMed citation does not guarantee that the article supports every sentence. Read the source.
+- Citation checks confirm only that the PMID exists and its title matches. They do not check that the article
+  supports the sentence, so a person must read the source.
+- The lab rule is a simplification: high inflammation markers support pneumonia, all-normal markers speak
+  against it, and low markers count as unclear. Real pneumonia can occur with normal markers.
 - Free Gemini input may be used by Google to improve its products, so never enter real patient data.
 
 ## Data source

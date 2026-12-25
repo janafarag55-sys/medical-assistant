@@ -22,13 +22,30 @@ RISKS = ["asthma", "lung disease", "diabetes", "sickle cell", "heart failure", "
 NEGATION = re.compile(r"\b(no|not|without|denies|denied|never|nor)\b")
 
 
+ALL_WORDS = sorted({w for _, words in SYMPTOMS.values() for w in words}, key=len, reverse=True)
+# text that holds nothing except symptom names, "and", "or", "any"
+ONLY_SYMPTOMS = re.compile(rf"\s*(?:(?:and|or|any|{'|'.join(ALL_WORDS)})\b\s*)+")
+
+
+def phrases(text):
+    """Split the text into (phrase, negated_from_before).
+
+    A "no" normally ends at the comma: "no fever, cough for 3 days" means there IS a cough.
+    It continues only through a plain list: "denies fever, cough or chest pain".
+    """
+    for sentence in re.split(r"[.;!?\n]|\bbut\b|\bhowever\b", text.lower()):
+        negated = False
+        for phrase in re.split(r",|\band (?=has\b|now\b)", sentence):
+            negated = negated and bool(ONLY_SYMPTOMS.fullmatch(phrase))
+            yield phrase, negated
+            negated = negated or bool(NEGATION.search(phrase))
+
+
 def mentioned(word, text):
-    """True if the word appears without a 'no / denies / without' earlier in the same phrase."""
-    for phrase in re.split(r"[.;!?\n]|\bbut\b|\bhowever\b", text.lower()):
-        for match in re.finditer(rf"\b{re.escape(word)}\b", phrase):
-            if not NEGATION.search(phrase[:match.start()]):
-                return True
-    return False
+    """True if the patient has it: the word appears and no "no / denies / without" applies to it."""
+    return any(not negated and not NEGATION.search(phrase[:match.start()])
+               for phrase, negated in phrases(text)
+               for match in re.finditer(rf"\b{re.escape(word)}\b", phrase))
 
 
 def by_rules(text):
